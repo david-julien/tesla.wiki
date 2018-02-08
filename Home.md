@@ -1,1 +1,1 @@
-Welcome to the tesla-api-challenge wiki!
+1. Install PostgreSQL
