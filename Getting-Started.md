@@ -1,3 +1,8 @@
+# Deployment
+1. [https://docs.docker.com/install/linux/docker-ce/ubuntu/](Install Docker)
+2. Open your terminal and run `docker compose up`
+
+# Local Development
 1. Clone the repo
 2. Install PostgreSQL and set up a database
 3. [Install Go](https://golang.org/doc/install)
