@@ -7,7 +7,7 @@ Deploying the server is easy! Only three easy steps:
 ## Settings
 PostgreSQL database settings and the application server settings can be set using environment variables in the `.db.env.example` and `.app.env.example` files respectively.
 
-By default the server will run on 0.0.0.0:80
+By default the server will run on `http://0.0.0.0:80`
 
 # Local Development
 1. Clone the repo
