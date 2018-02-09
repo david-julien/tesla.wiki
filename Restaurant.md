@@ -62,21 +62,13 @@ Adds a new address to a restaurant by its `"restaurant_id"`.
 ```
 
 # Query Restaurants
-Queries a list of restaurants constrained to the fields presented in the JSON body. Queries are in the form of, "find all restaurants called `"restaurant_name"` in `"city"` of the category `"category"` with an average total rating (custom comparator `"gle"=` `"gt" (greater than)` `"lt" (less than)`  `"gte" (greater than or equal to)` `"lte" = (less than or equal to)` `"e" = (equal to)`) `"total_score"`". Omitting a field in the JSON request omits the constraint in the query. If no constraints are listed, then a list of all restaurants will be returned.
+Queries a list of restaurants constrained to the fields presented in the JSON body. Queries are in the form of, "find all restaurants called `"restaurant_name"` in `"city"` of the category `"category"` with an average total rating (custom comparator `"gle"=` `"gt" (greater than)` `"lt" (less than)`  `"gte" (greater than or equal to)` `"lte" = (less than or equal to)` `"e" = (equal to)`) `"total-score"`". Omitting a field in the JSON request omits the constraint in the query. If no constraints are listed, then a list of all restaurants will be returned.
 
 ## Endpoint
-`/restaurant/query`
+`/restaurant/query/`
 
 ## Method Header
 `GET`
 
-## JSON Format
-``` JSON
-{
-    "restaurant_name":"SpaceX",
-    "city":"Redmond",
-    "category":"American",
-    "total_score":3,
-    "gle":"gte"
-}
-```
+## Example
+`/api/restaurant/query/?name=SpaceX&category=American&total-score=5&gle=gte`
