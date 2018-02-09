@@ -4,6 +4,9 @@ Deploying the server is easy! Only two quick steps:
 2. Clone the repo
 3. `cd` into the repo and run `docker compose up`
 
+## Settings
+PostgreSQL database settings and the application server settings can be set using environment variables in the `.db.env.example` and `.app.env.example` files respectively.
+
 # Local Development
 1. Clone the repo
 2. Install PostgreSQL and set up a database
