@@ -2,7 +2,7 @@
 Deploying the server is easy! Only three easy steps:
 1. [Install Docker](https://docs.docker.com/docker-for-mac/install/)
 2. Clone the repo
-3. `cd` into the repo and run `docker compose up`
+3. `cd` into the repo and run `docker-compose up`
 
 ## Settings
 PostgreSQL database settings and the application server settings can be set using environment variables in the `.db.env.example` and `.app.env.example` files respectively.
