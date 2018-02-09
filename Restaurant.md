@@ -4,7 +4,7 @@
 Adds a new restaurant and its address to the database.
 
 ### Endpoint
-`/restaurant/create`
+`/api/restaurant/create`
 
 ### Method Header
 `POST`
@@ -26,7 +26,7 @@ Adds a new restaurant and its address to the database.
 Updates a restaurant's name or category using a `"restaurant_id"`.
 
 ## Endpoint
-`/restaurant/update`
+`/api/restaurant/update`
 
 ## Method Header
 `POST`
@@ -45,7 +45,7 @@ Updates a restaurant's name or category using a `"restaurant_id"`.
 Adds a new address to a restaurant by its `"restaurant_id"`.
 
 ## Endpoint
-`/restaurant/add/address`
+`/api/restaurant/add/address`
 
 ## Method Header
 `POST`
@@ -65,7 +65,7 @@ Adds a new address to a restaurant by its `"restaurant_id"`.
 Queries a list of restaurants constrained using the URL query string. Queries are in the form of, "find all restaurants called `"restaurant_name"` in `"city"` of the category `"category"` with an average total rating (custom comparator `"gle"=` `"gt" (greater than)` `"lt" (less than)`  `"gte" (greater than or equal to)` `"lte" = (less than or equal to)` `"e" = (equal to)`) `"total-score"`". Omitting a field in the JSON request omits the constraint in the query. If no constraints are listed, then a list of all restaurants will be returned.
 
 ## Endpoint
-`/restaurant/query/?name={restaurant_name}&category={category}&total-score={[1-5]}&gle={["gt"|"lt"|"gte"|"lte"|"e"]}`
+`/api/restaurant/query/?name={restaurant_name}&category={category}&total-score={[1-5]}&gle={["gt"|"lt"|"gte"|"lte"|"e"]}`
 
 ## Method Header
 `GET`
