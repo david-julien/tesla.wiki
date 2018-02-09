@@ -43,22 +43,17 @@ Updates a user in the database with the corresponding fields in the JSON request
 Gets the user information for a `"user_id"`.
 
 ### Endpoint
-`/api/user/get`
+`/api/user/{user_id}`
 
 ### Header
 `GET`
-
-### JSON Format
-``` JSON
-{"user_id":"1"}
-```
 
 
 ## Get All Users' Info
 Gets a list of all the users in the database.
 
 ### Endpoint
-`/api/user/getall`
+`/api/users`
 
 ### Header
 `GET`
