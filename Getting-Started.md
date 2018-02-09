@@ -1,7 +1,8 @@
 # Deployment
 Deploying the server is easy! Only two quick steps:
 1. [Install Docker](https://docs.docker.com/docker-for-mac/install/)
-2. Open your terminal and run `docker compose up`
+2. Clone the repo
+3. `cd` into the repo and run `docker compose up`
 
 # Local Development
 1. Clone the repo
