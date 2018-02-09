@@ -45,27 +45,16 @@ Update rating is used to update a rating's score values based on its `"rating_id
 Gets all the ratings written by a specific user (`"user_id"`).
 
 ### Endpoint
-`/api/rating/getall/by/user`
+`/api/rating/user/{user_id}`
 
 ### Method Header
 `GET`
-
-### JSON Format
-``` JSON
-{"user_id":"1"}
-```
-
 
 ## Get All Ratings by Location
 Gets all the ratings written by a specific location (`"address_id"`).
 
 ### Endpoint
-`/api/rating/getall/by/location`
+`/api/rating/location/{address_id}`
 
 ### Method Header
 `GET`
-
-### JSON Format
-``` JSON
-{"address_id":"1"}
-```
