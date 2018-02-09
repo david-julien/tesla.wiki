@@ -1,5 +1,5 @@
 # Deployment
-1. [https://docs.docker.com/install/linux/docker-ce/ubuntu/](Install Docker)
+1. [Install Docker](https://docs.docker.com/docker-for-mac/install/)
 2. Open your terminal and run `docker compose up`
 
 # Local Development
