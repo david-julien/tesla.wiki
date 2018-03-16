@@ -6,3 +6,4 @@ Here is a list of further improvements to be made to the API given enough time.
 * Enable compression in HTTP header to reduce bandwidth 
 * Enable browser caching in HTTP header
 * Use Https in place of Http
+* Use protobufs?
